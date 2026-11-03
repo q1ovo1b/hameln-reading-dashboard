@@ -16305,5 +16305,452 @@ window.READING_DATA = [
         "chars": 106002
       }
     ]
+  },
+  {
+    "year": 2026,
+    "month": 10,
+    "sourceFile": "2026-10.html",
+    "monthly": {
+      "works": 30,
+      "episodes": 498,
+      "chars": 2536676
+    },
+    "cumulative": {
+      "works": 1150,
+      "episodes": 17115,
+      "chars": 90505456
+    },
+    "originals": [
+      {
+        "name": "僕のヒーローアカデミア",
+        "url": "https://syosetu.org/search/?mode=search&gensaku=%E5%8E%9F%E4%BD%9C%EF%BC%9A%E5%83%95%E3%81%AE%E3%83%92%E3%83%BC%E3%83%AD%E3%83%BC%E3%82%A2%E3%82%AB%E3%83%87%E3%83%9F%E3%82%A2",
+        "chars": 1101143
+      },
+      {
+        "name": "鬼滅の刃",
+        "url": "https://syosetu.org/search/?mode=search&gensaku=%E5%8E%9F%E4%BD%9C%EF%BC%9A%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83",
+        "chars": 488154
+      },
+      {
+        "name": "ファンタジー / 冒険・バトル",
+        "url": "https://syosetu.org/search/?mode=search&gensaku=%E8%88%9E%E5%8F%B0%EF%BC%9A%E3%83%95%E3%82%A1%E3%83%B3%E3%82%BF%E3%82%B8%E3%83%BC",
+        "chars": 164502
+      },
+      {
+        "name": "かぐや様は告らせたい",
+        "url": "https://syosetu.org/search/?mode=search&gensaku=%E5%8E%9F%E4%BD%9C%EF%BC%9A%E3%81%8B%E3%81%90%E3%82%84%E6%A7%98%E3%81%AF%E5%91%8A%E3%82%89%E3%81%9B%E3%81%9F%E3%81%84",
+        "chars": 121579
+      },
+      {
+        "name": "現代 / スポーツ",
+        "url": "https://syosetu.org/search/?mode=search&gensaku=%E8%88%9E%E5%8F%B0%EF%BC%9A%E7%8F%BE%E4%BB%A3",
+        "chars": 98948
+      },
+      {
+        "name": "ファンタジー / コメディ",
+        "url": "https://syosetu.org/search/?mode=search&gensaku=%E8%88%9E%E5%8F%B0%EF%BC%9A%E3%83%95%E3%82%A1%E3%83%B3%E3%82%BF%E3%82%B8%E3%83%BC",
+        "chars": 88909
+      },
+      {
+        "name": "現代 / 日常",
+        "url": "https://syosetu.org/search/?mode=search&gensaku=%E8%88%9E%E5%8F%B0%EF%BC%9A%E7%8F%BE%E4%BB%A3",
+        "chars": 81047
+      },
+      {
+        "name": "名探偵コナン",
+        "url": "https://syosetu.org/search/?mode=search&gensaku=%E5%8E%9F%E4%BD%9C%EF%BC%9A%E5%90%8D%E6%8E%A2%E5%81%B5%E3%82%B3%E3%83%8A%E3%83%B3",
+        "chars": 79810
+      },
+      {
+        "name": "ようこそ実力至上主義の教室へ",
+        "url": "https://syosetu.org/search/?mode=search&gensaku=%E5%8E%9F%E4%BD%9C%EF%BC%9A%E3%82%88%E3%81%86%E3%81%93%E3%81%9D%E5%AE%9F%E5%8A%9B%E8%87%B3%E4%B8%8A%E4%B8%BB%E7%BE%A9%E3%81%AE%E6%95%99%E5%AE%A4%E3%81%B8",
+        "chars": 61364
+      },
+      {
+        "name": "現代 / ノンジャンル",
+        "url": "https://syosetu.org/search/?mode=search&gensaku=%E8%88%9E%E5%8F%B0%EF%BC%9A%E7%8F%BE%E4%BB%A3",
+        "chars": 60368
+      },
+      {
+        "name": "現代 / 冒険・バトル",
+        "url": "https://syosetu.org/search/?mode=search&gensaku=%E8%88%9E%E5%8F%B0%EF%BC%9A%E7%8F%BE%E4%BB%A3",
+        "chars": 45559
+      },
+      {
+        "name": "超かぐや姫！",
+        "url": "https://syosetu.org/search/?mode=search&gensaku=%E5%8E%9F%E4%BD%9C%EF%BC%9A%E8%B6%85%E3%81%8B%E3%81%90%E3%82%84%E5%A7%AB%EF%BC%81",
+        "chars": 38620
+      },
+      {
+        "name": "歴史 / 冒険・バトル",
+        "url": "https://syosetu.org/search/?mode=search&gensaku=%E8%88%9E%E5%8F%B0%EF%BC%9A%E6%AD%B4%E5%8F%B2",
+        "chars": 36558
+      },
+      {
+        "name": "呪術廻戦",
+        "url": "https://syosetu.org/search/?mode=search&gensaku=%E5%8E%9F%E4%BD%9C%EF%BC%9A%E5%91%AA%E8%A1%93%E5%BB%BB%E6%88%A6",
+        "chars": 21050
+      },
+      {
+        "name": "艦隊これくしょん",
+        "url": "https://syosetu.org/search/?mode=search&gensaku=%E5%8E%9F%E4%BD%9C%EF%BC%9A%E8%89%A6%E9%9A%8A%E3%81%93%E3%82%8C%E3%81%8F%E3%81%97%E3%82%87%E3%82%93",
+        "chars": 18523
+      },
+      {
+        "name": "葬送のフリーレン",
+        "url": "https://syosetu.org/search/?mode=search&gensaku=%E5%8E%9F%E4%BD%9C%EF%BC%9A%E8%91%AC%E9%80%81%E3%81%AE%E3%83%95%E3%83%AA%E3%83%BC%E3%83%AC%E3%83%B3",
+        "chars": 16141
+      },
+      {
+        "name": "ONE PIECE",
+        "url": "https://syosetu.org/search/?mode=search&gensaku=%E5%8E%9F%E4%BD%9C%EF%BC%9AONE%20PIECE",
+        "chars": 14339
+      },
+      {
+        "name": "ハリー・ポッター",
+        "url": "https://syosetu.org/search/?mode=search&gensaku=%E5%8E%9F%E4%BD%9C%EF%BC%9A%E3%83%8F%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%9D%E3%83%83%E3%82%BF%E3%83%BC",
+        "chars": 62
+      }
+    ],
+    "titles": [
+      {
+        "title": "個性『不義遊戯』でいく！ 僕の曇らせアカデミア！",
+        "url": "https://syosetu.org/novel/334066/",
+        "chars": 940230
+      },
+      {
+        "title": "【RTA】鬼滅の刃RPG『長い長い人の歴史のほんの一欠片』獲得チャート",
+        "url": "https://syosetu.org/novel/382974/",
+        "chars": 488154
+      },
+      {
+        "title": "ヒーローと亜人",
+        "url": "https://syosetu.org/novel/294492/",
+        "chars": 126019
+      },
+      {
+        "title": "プラチナム・ライフ",
+        "url": "https://syosetu.org/novel/386205/",
+        "chars": 114993
+      },
+      {
+        "title": "【TS転生】僕はプロデューサー志望なんですが",
+        "url": "https://syosetu.org/novel/422532/",
+        "chars": 81047
+      },
+      {
+        "title": "マーリンなオリ主と降谷零",
+        "url": "https://syosetu.org/novel/428123/",
+        "chars": 79810
+      },
+      {
+        "title": "自分を傲慢悪役貴族だと思い込んでいる一般平民、努力してない天才を演じるため死ぬほど努力する",
+        "url": "https://syosetu.org/novel/386289/",
+        "chars": 65874
+      },
+      {
+        "title": "TASでカンストした次の人生。",
+        "url": "https://syosetu.org/novel/427109/",
+        "chars": 60722
+      },
+      {
+        "title": "スキル制ステータスで現代をお気楽に過ご……したい",
+        "url": "https://syosetu.org/novel/426648/",
+        "chars": 60368
+      },
+      {
+        "title": "七海千秋（別人）のようこそ実力至上主義の教室へ。",
+        "url": "https://syosetu.org/novel/429593/",
+        "chars": 51012
+      },
+      {
+        "title": "転生先のゲーム世界でアバズレヒロインが清楚堕ちしてる件",
+        "url": "https://syosetu.org/novel/426431/",
+        "chars": 45456
+      },
+      {
+        "title": "代償があるタイプの異能持ち女の子vsチートヒーラーvsダークライ",
+        "url": "https://syosetu.org/novel/427222/",
+        "chars": 43562
+      },
+      {
+        "title": "TS転生したし病弱系ヒロインになりてぇ！！ なった！！！",
+        "url": "https://syosetu.org/novel/424924/",
+        "chars": 43453
+      },
+      {
+        "title": "おせいそうすほそ系TSヒーラーは、生きているだけで偉いと思う",
+        "url": "https://syosetu.org/novel/426786/",
+        "chars": 40293
+      },
+      {
+        "title": "チートワイ、原作を守る",
+        "url": "https://syosetu.org/novel/427508/",
+        "chars": 38620
+      },
+      {
+        "title": "転生TS競馬モノ",
+        "url": "https://syosetu.org/novel/429941/",
+        "chars": 38226
+      },
+      {
+        "title": "転生弁慶、仁王立ちで庇うたびに女装ショタ上司が曇っていく",
+        "url": "https://syosetu.org/novel/427516/",
+        "chars": 36558
+      },
+      {
+        "title": "キロちゃんは休みたい！",
+        "url": "https://syosetu.org/novel/428497/",
+        "chars": 34894
+      },
+      {
+        "title": "貧乳好きなのにカードの精霊達の胸が大きすぎる",
+        "url": "https://syosetu.org/novel/423370/",
+        "chars": 29378
+      },
+      {
+        "title": "汚い艦娘を見つけたので虐待することにした",
+        "url": "https://syosetu.org/novel/128559/",
+        "chars": 18523
+      },
+      {
+        "title": "理論上、『聖剣』は錬金で作れる",
+        "url": "https://syosetu.org/novel/428504/",
+        "chars": 16181
+      },
+      {
+        "title": "大魔族の彼は人生を謳歌する",
+        "url": "https://syosetu.org/novel/343755/",
+        "chars": 16141
+      },
+      {
+        "title": "ドブカス悪役令嬢を演じてたつもりだけど、周囲の解釈が何か大きな事情を抱えている高潔な精神を持った貴族令嬢なんだけど",
+        "url": "https://syosetu.org/novel/428998/",
+        "chars": 14773
+      },
+      {
+        "title": "転生したらエースだった件",
+        "url": "https://syosetu.org/novel/430085/",
+        "chars": 14339
+      },
+      {
+        "title": "禪院家の影法術使い",
+        "url": "https://syosetu.org/novel/427461/",
+        "chars": 13148
+      },
+      {
+        "title": "綾小路のことを若造扱いするTS合法のじゃロリ教師",
+        "url": "https://syosetu.org/novel/430043/",
+        "chars": 10352
+      },
+      {
+        "title": "君こそ一番わるいやつ",
+        "url": "https://syosetu.org/novel/429760/",
+        "chars": 6586
+      },
+      {
+        "title": "初期配布式神が魔虚羅だった。",
+        "url": "https://syosetu.org/novel/401992/",
+        "chars": 5694
+      },
+      {
+        "title": "家入さんのところへ帰りたい",
+        "url": "https://syosetu.org/novel/426826/",
+        "chars": 2208
+      },
+      {
+        "title": "ハリー・ポッターと予言の少女",
+        "url": "https://syosetu.org/novel/352978/",
+        "chars": 62
+      }
+    ],
+    "daily": [
+      {
+        "date": "2026-10-31",
+        "works": 0,
+        "episodes": 0,
+        "chars": 0
+      },
+      {
+        "date": "2026-10-30",
+        "works": 1,
+        "episodes": 22,
+        "chars": 126019
+      },
+      {
+        "date": "2026-10-29",
+        "works": 0,
+        "episodes": 0,
+        "chars": 0
+      },
+      {
+        "date": "2026-10-28",
+        "works": 0,
+        "episodes": 0,
+        "chars": 0
+      },
+      {
+        "date": "2026-10-27",
+        "works": 0,
+        "episodes": 0,
+        "chars": 0
+      },
+      {
+        "date": "2026-10-26",
+        "works": 0,
+        "episodes": 0,
+        "chars": 0
+      },
+      {
+        "date": "2026-10-25",
+        "works": 0,
+        "episodes": 0,
+        "chars": 0
+      },
+      {
+        "date": "2026-10-24",
+        "works": 2,
+        "episodes": 9,
+        "chars": 34981
+      },
+      {
+        "date": "2026-10-23",
+        "works": 1,
+        "episodes": 14,
+        "chars": 82351
+      },
+      {
+        "date": "2026-10-22",
+        "works": 1,
+        "episodes": 46,
+        "chars": 252427
+      },
+      {
+        "date": "2026-10-21",
+        "works": 1,
+        "episodes": 2,
+        "chars": 638
+      },
+      {
+        "date": "2026-10-20",
+        "works": 1,
+        "episodes": 11,
+        "chars": 57606
+      },
+      {
+        "date": "2026-10-19",
+        "works": 5,
+        "episodes": 27,
+        "chars": 105070
+      },
+      {
+        "date": "2026-10-18",
+        "works": 4,
+        "episodes": 23,
+        "chars": 95497
+      },
+      {
+        "date": "2026-10-17",
+        "works": 0,
+        "episodes": 0,
+        "chars": 0
+      },
+      {
+        "date": "2026-10-16",
+        "works": 0,
+        "episodes": 0,
+        "chars": 0
+      },
+      {
+        "date": "2026-10-15",
+        "works": 0,
+        "episodes": 0,
+        "chars": 0
+      },
+      {
+        "date": "2026-10-14",
+        "works": 5,
+        "episodes": 45,
+        "chars": 122115
+      },
+      {
+        "date": "2026-10-13",
+        "works": 6,
+        "episodes": 25,
+        "chars": 75823
+      },
+      {
+        "date": "2026-10-12",
+        "works": 1,
+        "episodes": 43,
+        "chars": 385399
+      },
+      {
+        "date": "2026-10-11",
+        "works": 1,
+        "episodes": 26,
+        "chars": 227329
+      },
+      {
+        "date": "2026-10-10",
+        "works": 1,
+        "episodes": 34,
+        "chars": 327502
+      },
+      {
+        "date": "2026-10-09",
+        "works": 2,
+        "episodes": 47,
+        "chars": 106508
+      },
+      {
+        "date": "2026-10-08",
+        "works": 3,
+        "episodes": 19,
+        "chars": 95852
+      },
+      {
+        "date": "2026-10-07",
+        "works": 5,
+        "episodes": 62,
+        "chars": 216099
+      },
+      {
+        "date": "2026-10-06",
+        "works": 2,
+        "episodes": 18,
+        "chars": 81856
+      },
+      {
+        "date": "2026-10-05",
+        "works": 2,
+        "episodes": 32,
+        "chars": 112686
+      },
+      {
+        "date": "2026-10-04",
+        "works": 0,
+        "episodes": 0,
+        "chars": 0
+      },
+      {
+        "date": "2026-10-03",
+        "works": 1,
+        "episodes": 3,
+        "chars": 3774
+      },
+      {
+        "date": "2026-10-02",
+        "works": 0,
+        "episodes": 0,
+        "chars": 0
+      },
+      {
+        "date": "2026-10-01",
+        "works": 1,
+        "episodes": 10,
+        "chars": 27144
+      }
+    ]
   }
 ]
